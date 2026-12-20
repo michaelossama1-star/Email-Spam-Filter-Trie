@@ -1,0 +1,90 @@
+spam | Congratulations! You have WON a FREE iPhone. Click here to claim your prize now!!!
+spam | You are our lucky winner! Claim your $1000 cash reward today, limited time offer
+spam | URGENT: your account has been suspended. Verify your password immediately at this link
+spam | Make money fast working from home, earn $5000 per week guaranteed!!!
+spam | Cheap viagra and cialis pills online, no prescription needed, discount pharmacy
+spam | Get rich quick with this amazing investment opportunity, double your money in 7 days
+spam | Exclusive deal: buy one get one free, click now before the offer expires
+spam | You have been selected for a free cruise to the Bahamas, call now to claim
+spam | Lose 20 pounds in 2 weeks with this miracle weight loss pill, order now
+spam | Dear friend, I am a prince and need your help to transfer 10 million dollars
+spam | Your loan is pre-approved! Low interest rates, no credit check, apply today
+spam | Winner announcement: you won the international lottery jackpot, send your bank details
+spam | Hot singles in your area are waiting to meet you, click here now
+spam | Act now! Limited offer on casino bonus, free spins and cash prizes!!!
+spam | Earn extra cash online, no experience required, 100% free to join
+spam | Claim your free gift card now, only a few left, hurry!!!
+spam | Your PayPal account needs verification, click the link to confirm your billing information
+spam | Bitcoin investment guaranteed profit, join our crypto trading program today
+spam | FREE FREE FREE ringtones download now, text WIN to 80888
+spam | Unsecured debt relief, eliminate your credit card debt fast, call our toll free number
+spam | Congratulations you have been chosen to receive a cash reward of $500
+spam | Cheap replica watches Rolex Omega best price discount sale
+spam | Increase your income by working just 2 hours a day from home, guaranteed results
+spam | Attention winner: your prize is waiting, provide your address and fee to receive it
+spam | Click here to unsubscribe or claim your exclusive bonus offer today
+spam | Special promotion: 90% off designer bags, limited stock, order now
+spam | Your mailbox is full, verify your account to avoid suspension, click below
+spam | Instant approval credit card with $10000 limit, apply now free
+spam | Work from home opportunity, be your own boss, make thousands weekly
+spam | You won a brand new car! Call now to claim your prize before it expires
+spam | Miracle cream removes wrinkles in days, buy now with 50% discount
+spam | Final notice: your warranty is about to expire, call now to renew
+spam | Online pharmacy: cheap meds, viagra, painkillers, fast shipping, no prescription
+spam | Get paid to take surveys, earn $100 per survey, sign up free
+spam | Dear customer your bank account is locked, verify your identity immediately
+spam | Amazing offer!!! Free trial, cancel anytime, click to subscribe now
+spam | Hello dear, I have an inheritance of 5 million dollars for you, reply urgently
+spam | Casino jackpot winner! Deposit now and get 200% bonus, free cash
+spam | Double your bitcoin in 24 hours, guaranteed returns, invest now
+spam | Exclusive VIP membership, free access, limited time, act now
+spam | Lowest mortgage rates guaranteed, refinance now and save thousands
+spam | You have an unclaimed package, pay the delivery fee to receive it
+spam | Buy followers and likes cheap, instant delivery, best offer online
+spam | Winning notification: your email address won 1 million in our promotion
+spam | Earn money online with no investment, click here to start earning today
+ham | Hi team, the meeting has been moved to 3pm tomorrow in room 204
+ham | Please find attached the report for the data structures project
+ham | Can we reschedule our lunch to Thursday? Something came up on Wednesday
+ham | The lecture on binary search trees will be recorded and uploaded to the portal
+ham | Reminder: assignment 3 is due on Sunday at midnight, submit on the course website
+ham | Thanks for your help with the presentation, it went really well
+ham | Mom asked if you are coming home for the weekend, let her know
+ham | The project group meeting is at the library after the lab session
+ham | Here are my notes from today's lecture about hash tables and collisions
+ham | Could you review my code for the trie insert function before I push it?
+ham | Happy birthday! Hope you have a wonderful day with your family
+ham | The exam schedule has been published, our final exam is on the 20th
+ham | Let's study together for the midterm, I will bring the slides
+ham | Your order from the bookstore has been shipped and will arrive on Monday
+ham | Dr. Sarah moved the office hours to Tuesday from 11 to 1
+ham | I pushed the new version of the GUI, please pull and test it
+ham | Are you free to call tonight to discuss the project requirements?
+ham | The quiz on algorithm efficiency and big oh notation is next week
+ham | Thank you for attending the workshop, the slides are attached
+ham | We need to finish the documentation and the class diagram by Friday
+ham | Dinner at my place on Saturday, bring something sweet
+ham | The lab will be closed tomorrow due to maintenance
+ham | Can you send me the link to the shared folder for the project?
+ham | Great job on the demo today, the professor liked the interface
+ham | Please remember to bring your student ID to the exam hall
+ham | I will be late to the meeting, start without me
+ham | The teaching assistant posted the solution of the sheet on the portal
+ham | Let me know what time works for you to meet and divide the tasks
+ham | The train leaves at 8 in the morning, see you at the station
+ham | Your appointment with the dentist is confirmed for next Wednesday
+ham | We should test the remove function with words that share a prefix
+ham | Attached is the invoice for last month, let me know if you have questions
+ham | The football match is on Friday evening, are you coming?
+ham | I finished my part of the tokenizer, it removes stop words now
+ham | Please update the README with the build instructions
+ham | Can you check the attached document and send me your comments?
+ham | Our next lecture covers AVL trees and red black trees
+ham | Hey, did you see the new schedule for the second term?
+ham | The conference call is scheduled for 10am, here is the agenda
+ham | Thanks for the book recommendation, I started reading it yesterday
+ham | Don't forget to water the plants while I am traveling
+ham | The group chat says we meet at the cafeteria at noon
+ham | I uploaded the presentation slides, please add your section
+ham | Weekly report: we finished the trie class and started the spam filter
+ham | Could you please confirm your attendance for the graduation ceremony?
